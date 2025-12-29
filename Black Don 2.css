@@ -1,0 +1,78 @@
+a {
+text-decoration:none;
+}
+h1 {
+text-align:center;
+align-items:center;
+justify-content:center;
+text-shadow: 2px 2px 5px red;
+border:0px solid black;
+border-radius:15px;
+padding:30px;
+border-color:pink;
+display:flex-inline;
+animation: fade-loop 3s ease-in-out infinite;
+}
+@keyframes fade-loop {
+0%{opacity: 0;}
+100%{opacity: 1;}
+}
+.nav-link,.footer-links {
+text-align:right;
+border:none;
+border-radius:5px;
+padding:20px;
+gap:15x;
+}
+h2 {
+text-align:center;
+color:rgba(255, 0, 0, 1);
+text-shadow:2px 2px 2px yellow;
+animation:slide-up 2s ease-out infinite;
+}
+@keyframes slide-up {
+from {transform:translateY(100%);
+opacity:0;}
+to {transform:translateY(0);opacity: 1;}
+}
+.image-gallary {
+width:150;
+height:10;
+object-fit:cover;
+display:flex;
+padding:20px;
+gap:10px;
+}
+h1::before {
+image: url("black don 2.png");
+}
+button {
+top-border-color: #64b5f6;
+border-color: #fff2cd;
+border-radius:50px;
+}
+#backvid {
+width:100%;
+height:100%;
+position:fixed;
+object-fit:cover;
+z-index: -1;
+}
+header {
+display:flex;
+justify-content:center;
+background-color:pink;
+border: 4px dodgerblue;
+padding:10px;
+opacity:0.5;
+border-radius:100px;
+gap:0px;
+}
+section {
+background-color:dodgerblue;
+border: 4px dodgerblue;
+opacity:0.7;
+border-radius:20px;
+gap:20px;
+padding:20px;
+}
